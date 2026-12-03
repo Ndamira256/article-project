@@ -1,57 +1,81 @@
 <?php
+
 /** @var yii\web\View $this */
 
 use yii\helpers\Url;
 
 ?>
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <title>Hello, world!</title>
 </head>
+
 <body>
-    
+
     <div class="row">
-        <div class="col-sm-3"></div>
-                <div class="col-sm-6">
-
-                    <table class="table table-striped">
-                        <thead>
-                            <tr>
-                                <th>ID</th>
-                                <th>Title</th>
-                                <th>Content</th>
-                                <th>Action</th>
-                            </tr>
-
-                        </thead>
-
-                        <tbody>
-                            <?php foreach($data as $val){?>
-                                <tr>
-                                    <td><?= $val['post_id'] ?></td>
-                                    <td><?= $val['title'] ?></td>
-                                    <td><?= $val['content'] ?></td>
-
-                                    <td>
-                                        <a class="btn btn-primary" href="<?= Url::toRoute(['update','id'=>$val['post_id']]) ?>">Edit</a>
-                                         <a onclick="return confirm('Are you sure?')" class="btn btn-danger" href="<?= Url::toRoute(['delete','id'=>$val['post_id']]) ?>">Delete</a>
-                                            <a class="btn btn-primary" href="<?= Url::toRoute(['update','id'=>$val['post_id']]) ?>">Update</a>
-                                    </td>
-
-                                </tr>
-                            <?php }?>
-
-                        </tbody>
-                    </table>
-
+        <div class="col-sm-3">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                    <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a>
                 </div>
-        <div class="col-sm-3"></div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+
+            <div class="card">
+                <?php foreach ($data as $val) { ?>
+                <div class="card-header">
+                    <p><?= $val['title'] ?></p>
+                </div>
+                <div class="card-body">
+                    <blockquote class="blockquote mb-0">
+                        
+                        <p><?= $val['content'] ?></p>
+                        <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
+                    </blockquote>
+                </div>
+                <?php }?>
+            </div>
+
+        </div>
+        <div class="col-sm-3">
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                    <a href="#" class="card-link">Card link</a>
+                    <a href="#" class="card-link">Another link</a>
+                </div>
+            </div>
+        </div>
 
     </div>
 
+    <!-- Optional JavaScript; choose one of the two! -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    -->
 </body>
+
 </html>
