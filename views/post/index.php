@@ -33,7 +33,7 @@ use yii\helpers\Url;
 <body>
 
     <div class="row">
-        <div class="col-sm-3">
+        <div class="col-sm-2">
             <!-- THE RIGHT SIDE TOP MOST SECTION  -->
             <div class="collapse" id="navbarToggleExternalContent">
                 <div class="bg-dark p-4">
@@ -48,31 +48,32 @@ use yii\helpers\Url;
                         <span class="navbar-toggler-icon"></span>
                     </button>
                 </div>
+           
 
-                <div class="card" style="width: 18rem;">
-                    <div class="card-body">
-                        <h5 class="card-title">DEV Community is a community of 4,242,676 amazing developers</h5>
-                        <!-- <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6> -->
-                        <p class="card-text">We're a place where coders share, stay up-to-date and grow their careers.</p>
-                        <a class="btn" href="">Login</a>
-                        <a class="btn btn-primary" href="">Create Account</a>
-                    </div>
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <h5 class="card-title">DEV Community is a community of 4,242,676 amazing developers</h5>
+                    <!-- <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6> -->
+                    <p class="card-text">We're a place where coders share, stay up-to-date and grow their careers.</p>
+                    <a class="btn" href="">Login</a>
+                    <a class="btn btn-primary" href="">Create Account</a>
                 </div>
-                <!-- ADD THE LIST OF LINKS TO OTHER PAGES IN THE LEFT SIDEBAR -->
-            </nav>
+            </div>
+            <!-- ADD THE LIST OF LINKS TO OTHER PAGES IN THE LEFT SIDEBAR -->
+
         </div>
         </nav>
         <!-- THE CENTER OF THE BODY WITH THE STORIES -->
-        <div class="col-sm-6">
+        <div class="col-sm-8">
             <ul class="nav">
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Relevant</a>
+                    <a class="nav-link active fs-5" aria-current="page" href="#">Relevant</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Latest</a>
+                    <a class="nav-link fs-5" href="#">Latest</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Top</a>
+                    <a class="nav-link fs-5" href="#">Top</a>
                 </li>
             </ul>
             <!-- <div>
@@ -96,42 +97,43 @@ use yii\helpers\Url;
             </div>
 
         </div>
+
         <!-- THE RIGHT SIDE BAR WITH THE CARDS, HERE THERE SHOULD BE;
             - DEVELOPER CENSUS BANNER SECTION/CARD
             - WHAT'S HAPPENING THIS WEEK SECTION/CARD
             - COMING UP SECTION
             - # discuss section -->
 
-        <div class="col-sm-3">
+        <div class="col-sm-2">
             <!-- BEGINGING OF THE RIGHT SECTION CODE -->
             <div class="card" style="width: 18rem;">
                 <div class="card-body">
                     <h5 class="card-title">Live Stream</h5>
                     <h6 class="card-subtitle mb-2 text-muted">#livestream</h6>
                     <ul>
-                        <li>11:00AM-1:00PM ET</li>  
-                        <li>1:00AM-2:00PM ET</li>   
+                        <li>11:00AM-1:00PM ET</li>
+                        <li>1:00AM-2:00PM ET</li>
                         <li>6:00PM-7:00PM ET</li>
-                        <li>11:00AM-1:00PM ET</li>  
-                        <li>1:00AM-2:00PM ET</li>   
+                        <li>11:00AM-1:00PM ET</li>
+                        <li>1:00AM-2:00PM ET</li>
                         <li>6:00PM-7:00PM ET</li>
                     </ul>
                     <a href="#" class="card-link">tolivestream1</a>
                     <a href="#" class="card-link">tolivestream2</a>
                 </div>
             </div>
-            
+
             <div class="card" style="width: 18rem;">
                 <div class="card-body">
                     <p>👋 What's happening this week</p>
                     <h5 class="card-title">Coming Soon</h5>
                     <h6 class="card-subtitle mb-2 text-muted">#comingsoon</h6>
                     <ul>
-                        <li>hackathon 11:00AM-1:00PM ET</li>  
-                        <li>1:00AM-2:00PM ET</li>   
+                        <li>hackathon 11:00AM-1:00PM ET</li>
+                        <li>1:00AM-2:00PM ET</li>
                         <li>6:00PM-7:00PM ET</li>
-                        <li>11:00AM-1:00PM ET</li>  
-                        <li>1:00AM-2:00PM ET</li>   
+                        <li>11:00AM-1:00PM ET</li>
+                        <li>1:00AM-2:00PM ET</li>
                         <li>6:00PM-7:00PM ET</li>
                     </ul>
                     <a href="#" class="card-link">tolivestream1</a>
@@ -139,25 +141,36 @@ use yii\helpers\Url;
                 </div>
             </div>
 
-              <div class="card" style="width: 18rem;">
+            <div class="card" style="width: 18rem;">
                 <div class="card-body">
                     <p>👋 What's happening this week</p>
                     <h5 class="card-title">#discuss</h5>
                     <h6 class="card-subtitle mb-2 text-muted">Discussion threads targeting the whole community!</h6>
                     <ul>
-                        <li>hackathon 11:00AM-1:00PM ET</li>  
-                        <li>1:00AM-2:00PM ET</li>   
+                        <li>hackathon 11:00AM-1:00PM ET</li>
+                        <li>1:00AM-2:00PM ET</li>
                         <li>6:00PM-7:00PM ET</li>
-                        <li>11:00AM-1:00PM ET</li>  
-                        <li>1:00AM-2:00PM ET</li>   
+                        <li>11:00AM-1:00PM ET</li>
+                        <li>1:00AM-2:00PM ET</li>
                         <li>6:00PM-7:00PM ET</li>
                     </ul>
-                    <a href="#" class="card-link">tolivestream1</a>
-                    <a href="#" class="card-link">tolivestream2</a>
+                    <a href="#" class="card-link">chatroom1</a>
+                    <a href="#" class="card-link">chatroom2</a>
                 </div>
             </div>
 
-        <!-- END OF THE RIGHT SIDE SECTION CODE    -->
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <p>👋 What's happening this week</p>
+                    <h5 class="card-title">#hackathon</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">may the best hacker win</h6>
+
+                    <!-- INSERT AN IMAGE HERE -->
+
+                </div>
+            </div>
+
+            <!-- END OF THE RIGHT SIDE SECTION CODE    -->
         </div>
 
     </div>
