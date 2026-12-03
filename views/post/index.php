@@ -101,17 +101,63 @@ use yii\helpers\Url;
             - WHAT'S HAPPENING THIS WEEK SECTION/CARD
             - COMING UP SECTION
             - # discuss section -->
-            
+
         <div class="col-sm-3">
+            <!-- BEGINGING OF THE RIGHT SECTION CODE -->
             <div class="card" style="width: 18rem;">
                 <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="#" class="card-link">Card link</a>
-                    <a href="#" class="card-link">Another link</a>
+                    <h5 class="card-title">Live Stream</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">#livestream</h6>
+                    <ul>
+                        <li>11:00AM-1:00PM ET</li>  
+                        <li>1:00AM-2:00PM ET</li>   
+                        <li>6:00PM-7:00PM ET</li>
+                        <li>11:00AM-1:00PM ET</li>  
+                        <li>1:00AM-2:00PM ET</li>   
+                        <li>6:00PM-7:00PM ET</li>
+                    </ul>
+                    <a href="#" class="card-link">tolivestream1</a>
+                    <a href="#" class="card-link">tolivestream2</a>
                 </div>
             </div>
+            
+            <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <p>👋 What's happening this week</p>
+                    <h5 class="card-title">Coming Soon</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">#comingsoon</h6>
+                    <ul>
+                        <li>hackathon 11:00AM-1:00PM ET</li>  
+                        <li>1:00AM-2:00PM ET</li>   
+                        <li>6:00PM-7:00PM ET</li>
+                        <li>11:00AM-1:00PM ET</li>  
+                        <li>1:00AM-2:00PM ET</li>   
+                        <li>6:00PM-7:00PM ET</li>
+                    </ul>
+                    <a href="#" class="card-link">tolivestream1</a>
+                    <a href="#" class="card-link">tolivestream2</a>
+                </div>
+            </div>
+
+              <div class="card" style="width: 18rem;">
+                <div class="card-body">
+                    <p>👋 What's happening this week</p>
+                    <h5 class="card-title">#discuss</h5>
+                    <h6 class="card-subtitle mb-2 text-muted">Discussion threads targeting the whole community!</h6>
+                    <ul>
+                        <li>hackathon 11:00AM-1:00PM ET</li>  
+                        <li>1:00AM-2:00PM ET</li>   
+                        <li>6:00PM-7:00PM ET</li>
+                        <li>11:00AM-1:00PM ET</li>  
+                        <li>1:00AM-2:00PM ET</li>   
+                        <li>6:00PM-7:00PM ET</li>
+                    </ul>
+                    <a href="#" class="card-link">tolivestream1</a>
+                    <a href="#" class="card-link">tolivestream2</a>
+                </div>
+            </div>
+
+        <!-- END OF THE RIGHT SIDE SECTION CODE    -->
         </div>
 
     </div>
