@@ -17,41 +17,91 @@ use yii\helpers\Url;
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
-    <title>Hello, world!</title>
+    <nav class="navbar fixed-top navbar-light bg-secondary">
+        <div class="container-fluid">
+            <a class="navbar-brand">DEV</a>
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-dark" type="submit">Login</button>
+                <!-- <a class="btn btn-primary" href="">Create Account</a> -->
+
+            </form>
+        </div>
+    </nav>
 </head>
 
 <body>
 
     <div class="row">
         <div class="col-sm-3">
-            <div class="card" style="width: 18rem;">
-                <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
-                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                    <a href="#" class="card-link">Card link</a>
-                    <a href="#" class="card-link">Another link</a>
+            <!-- THE RIGHT SIDE TOP MOST SECTION  -->
+            <div class="collapse" id="navbarToggleExternalContent">
+                <div class="bg-dark p-4">
+                    <h5 class="text-white h4">Collapsed content</h5>
+                    <span class="text-muted">Toggleable via the navbar brand.</span>
                 </div>
             </div>
+
+            <nav class="navbar navbar-dark bg-light">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title">DEV Community is a community of 4,242,676 amazing developers</h5>
+                        <!-- <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6> -->
+                        <p class="card-text">We're a place where coders share, stay up-to-date and grow their careers.</p>
+                        <a class="btn" href="">Login</a>
+                        <a class="btn btn-primary" href="">Create Account</a>
+                    </div>
+                </div>
+                <!-- ADD THE LIST OF LINKS TO OTHER PAGES IN THE LEFT SIDEBAR -->
+            </nav>
         </div>
+        </nav>
+        <!-- THE CENTER OF THE BODY WITH THE STORIES -->
         <div class="col-sm-6">
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Relevant</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Latest</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Top</a>
+                </li>
+            </ul>
+            <!-- <div>
+                <a class="btn" href="">Relevant</a>
+                <a class="btn" href="">Latest</a>
+                <a class="btn" href="">Top</a>
+            </div> -->
 
             <div class="card">
                 <?php foreach ($data as $val) { ?>
-                <div class="card-header">
-                    <p><?= $val['title'] ?></p>
-                </div>
-                <div class="card-body">
-                    <blockquote class="blockquote mb-0">
-                        
-                        <p><?= $val['content'] ?></p>
-                        <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
-                    </blockquote>
-                </div>
-                <?php }?>
+                    <div class="card-header">
+                        <p><?= $val['title'] ?></p>
+                    </div>
+                    <div class="card-body">
+                        <blockquote class="blockquote mb-0">
+                            <p><?= $val['content'] ?></p>
+                            <footer class="blockquote-footer">Someone famous in <cite title="Source Title">Source Title</cite></footer>
+                        </blockquote>
+                    </div>
+                <?php } ?>
             </div>
 
         </div>
+        <!-- THE RIGHT SIDE BAR WITH THE CARDS, HERE THERE SHOULD BE;
+            - DEVELOPER CENSUS BANNER SECTION/CARD
+            - WHAT'S HAPPENING THIS WEEK SECTION/CARD
+            - COMING UP SECTION
+            - # discuss section -->
+            
         <div class="col-sm-3">
             <div class="card" style="width: 18rem;">
                 <div class="card-body">
