@@ -27,7 +27,7 @@ class Posts extends \yii\db\ActiveRecord
         return '{{%posts}}';
     }
 
-    /**
+    /**                     
      * {@inheritdoc}
      */
     public function rules()

@@ -22,10 +22,11 @@ class PostController extends \yii\web\Controller
 
     public function actionIndex()
     {
-        
-        $data = Posts::find()->all();
+        $posts = Posts::find()
+            ->orderBy(['created_at' => SORT_DESC])
+            ->all();
 
-        return $this->render('index', ['data' => $data]);
+        return $this->render('index', ['posts' => $posts]);
     }
 
 }
